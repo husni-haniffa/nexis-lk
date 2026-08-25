@@ -1,52 +1,56 @@
 import React from 'react'
 import Link from 'next/link'
-
 import { ShieldCheck, ArrowRight } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 
 const Hero = () => {
     return (
-        <section className="relative overflow-hidden bg-white text-black dark:bg-black dark:text-white py-16 lg:py-24 border-b border-black/10 dark:border-white/10">
-            <div className="container mx-auto px-4">
-                <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+        <section className="relative overflow-hidden bg-slate-50 py-16 text-slate-900 lg:py-24">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
 
                     {/* Content Left Column */}
                     <div className="flex flex-col items-start space-y-6 text-left">
                         {/* Authorized Dealer Badge */}
                         <Badge
-                            className="px-3 py-1 flex items-center gap-2 border border-black dark:border-white text-xs font-semibold uppercase tracking-wider bg-transparent text-black dark:text-white rounded-full"
+                            variant="outline"
+                            className="flex items-center gap-2 rounded-full border-blue-200 bg-blue-50/80 px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-blue-700 backdrop-blur-sm"
                         >
-                            <ShieldCheck className="w-4 h-4 text-black dark:text-white" />
+                            <ShieldCheck className="h-4 w-4 text-blue-600" />
                             <span>Authorized Puremind Dealer</span>
                         </Badge>
 
                         {/* Main Headline */}
-                        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-black dark:text-white">
+                        <h1 className="text-4xl font-black tracking-tight leading-tight text-slate-900 sm:text-5xl lg:text-6xl">
                             Your Complete AC Solution: Sales, Wholesale & Expert Repair
                         </h1>
 
                         {/* Subtext */}
-                        <p className="text-base sm:text-lg text-black/70 dark:text-white/70 max-w-xl leading-relaxed">
+                        <p className="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
                             We do it all. From retail purchases and bulk wholesale orders of top AC brands to certified installation, routine maintenance, and emergency repairs.
                         </p>
 
                         {/* Action Buttons */}
-                        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto pt-2">
+                        <div className="flex w-full flex-col gap-4 pt-2 sm:w-auto sm:flex-row sm:items-center">
                             <Button
+                                
                                 size="lg"
-                                className="gap-2 font-semibold bg-black text-white hover:bg-black/80 dark:bg-white dark:text-black dark:hover:bg-white/90 border border-black dark:border-white"
+                                className="bg-blue-600 font-medium text-white shadow-sm shadow-blue-500/20 hover:bg-blue-700"
                             >
-                                <Link href="/#contact" className="flex items-center gap-2">
+                                <Link href="/#contact" className="inline-flex items-center justify-center gap-2">
                                     Get a Free Quote
-                                    <ArrowRight className="w-4 h-4" />
+                                    <ArrowRight className="h-4 w-4" />
                                 </Link>
                             </Button>
+
                             <Button
+                                
                                 size="lg"
-                                className="border border-black text-black bg-transparent hover:bg-black hover:text-white dark:border-white dark:text-white dark:hover:bg-white dark:hover:text-black transition-colors"
+                                variant="outline"
+                                className="border-slate-200 bg-white font-medium text-slate-700 shadow-sm transition-colors hover:bg-blue-100 hover:text-slate-950"
                             >
-                                <Link href="/#services">
+                                <Link href="/#services" className="inline-flex items-center justify-center">
                                     Explore Services
                                 </Link>
                             </Button>
@@ -54,12 +58,15 @@ const Hero = () => {
                     </div>
 
                     {/* Product Image Right Column */}
-                    <div className="relative flex justify-center items-center">
-                        <div className="relative w-full max-w-md lg:max-w-none rounded-2xl overflow-hidden border-2 border-black dark:border-white bg-white dark:bg-black shadow-2xl">
+                    <div className="relative flex items-center justify-center">
+                        {/* Soft background glow backdrop */}
+                        <div className="absolute -inset-4 rounded-3xl bg-blue-500/10 blur-2xl" />
+
+                        <div className="relative w-full max-w-md overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-xl lg:max-w-none">
                             <img
-                                src="http://googleusercontent.com/image_collection/image_retrieval/170575336047734207_0"
+                                src="https://5.imimg.com/data5/SELLER/Default/2024/8/442729032/YA/MZ/ZY/226796419/puremind-famous-brand-supplier-r410a-12kw-1-5-hp-split-air-conditioner-cooling-heating-1000x1000.jpeg"
                                 alt="Modern Puremind Air Conditioner Unit"
-                                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
+                                className="h-auto w-full object-cover transition-transform duration-500 hover:scale-105"
                             />
                         </div>
                     </div>

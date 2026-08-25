@@ -5,80 +5,78 @@ import { Button } from '@/components/ui/button'
 
 const CTA = () => {
     return (
-        <section
-            id="contact"
-            className="py-16 lg:py-24 bg-black text-white dark:bg-white dark:text-black border-b border-black/10 dark:border-white/10"
-        >
-            <div className="container mx-auto px-4">
-                <div className="max-w-4xl mx-auto border-2 border-white dark:border-black p-8 sm:p-12 rounded-2xl bg-black dark:bg-white text-center space-y-8">
+        <section id="contact" className="bg-slate-50 py-16 lg:py-24">
+            <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="mx-auto max-w-4xl space-y-8 rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm sm:p-12">
 
                     {/* Main Title & Subtitle */}
                     <div className="space-y-3">
-                        <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-white dark:text-black">
+                        <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
                             Need a Custom Quotation or Have Questions?
                         </h2>
-                        <p className="text-base text-white/70 dark:text-black/70 max-w-xl mx-auto">
+                        <p className="mx-auto max-w-xl text-base text-slate-600">
                             Get in touch with our expert team today for retail purchases, wholesale orders, or emergency repair scheduling.
                         </p>
                     </div>
 
                     {/* Contact Details Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-white/20 dark:border-black/20">
+                    <div className="grid grid-cols-1 gap-6 border-t border-slate-100 pt-8 md:grid-cols-3">
 
                         {/* Address */}
-                        <div className="flex flex-col items-center space-y-2 p-4">
-                            <div className="w-10 h-10 rounded-full border border-white dark:border-black flex items-center justify-center">
-                                <MapPin className="w-5 h-5" />
+                        <div className="flex flex-col items-center space-y-2 rounded-xl p-4 transition-colors hover:bg-slate-50">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                                <MapPin className="h-5 w-5" />
                             </div>
-                            <span className="text-xs uppercase tracking-wider font-semibold text-white/60 dark:text-black/60">
+                            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                                 Visit Us
                             </span>
-                            <p className="text-sm font-medium">124 Main Street, Suite 100</p>
+                            <p className="text-sm font-medium text-slate-900">124 Company St, Suite 100</p>
                         </div>
 
                         {/* Phone */}
-                        <div className="flex flex-col items-center space-y-2 p-4">
-                            <div className="w-10 h-10 rounded-full border border-white dark:border-black flex items-center justify-center">
-                                <Phone className="w-5 h-5" />
+                        <div className="flex flex-col items-center space-y-2 rounded-xl p-4 transition-colors hover:bg-slate-50">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                                <Phone className="h-5 w-5" />
                             </div>
-                            <span className="text-xs uppercase tracking-wider font-semibold text-white/60 dark:text-black/60">
+                            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                                 Call Us
                             </span>
                             <a
-                                href="tel:123456789"
-                                className="text-sm font-medium hover:underline transition-all"
+                                href="tel:+14346000000"
+                                className="text-sm font-medium text-slate-900 transition-colors hover:text-blue-600"
                             >
-                                +1 (123) 456-789
+                                +1 (434) 600-0000
                             </a>
                         </div>
 
                         {/* Email */}
-                        <div className="flex flex-col items-center space-y-2 p-4">
-                            <div className="w-10 h-10 rounded-full border border-white dark:border-black flex items-center justify-center">
-                                <Mail className="w-5 h-5" />
+                        <div className="flex flex-col items-center space-y-2 rounded-xl p-4 transition-colors hover:bg-slate-50">
+                            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-blue-50 text-blue-600">
+                                <Mail className="h-5 w-5" />
                             </div>
-                            <span className="text-xs uppercase tracking-wider font-semibold text-white/60 dark:text-black/60">
+                            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                                 Email Us
                             </span>
                             <a
-                                href="mailto:support@nexis.com"
-                                className="text-sm font-medium hover:underline transition-all"
+                                href="mailto:info@nexis.com"
+                                className="text-sm font-medium text-slate-900 transition-colors hover:text-blue-600"
                             >
-                                support@nexis.com
+                                info@nexis.com
                             </a>
                         </div>
 
                     </div>
 
                     {/* Action Button */}
-                    <div className="pt-4">
+                    <div className="pt-2">
                         <Button
+                            
                             size="lg"
-                            className="bg-white text-black hover:bg-white/90 dark:bg-black dark:text-white dark:hover:bg-black/90 font-semibold border border-white dark:border-black px-8"
+                            className="bg-blue-600 px-8 font-medium text-white shadow-sm shadow-blue-500/20 hover:bg-blue-700"
                         >
-                            <Link href="mailto:support@nexis.com" className="flex items-center gap-2">
+                            <Link href="mailto:info@nexis.com" className="inline-flex items-center gap-2">
                                 Request a Quote Now
-                                <ArrowRight className="w-4 h-4" />
+                                <ArrowRight className="h-4 w-4" />
                             </Link>
                         </Button>
                     </div>

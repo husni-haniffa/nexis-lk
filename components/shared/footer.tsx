@@ -4,54 +4,74 @@ import { MapPin, Phone, Mail, Clock } from 'lucide-react'
 
 const Footer = () => {
     return (
-        <footer className="bg-white text-zinc-600 dark:bg-zinc-950 dark:text-zinc-400 border-t border-zinc-200 dark:border-zinc-800">
-            <div className="container mx-auto px-4 py-12">
+        <footer className="border-t border-slate-100 bg-white text-slate-600">
+            <div className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
                 {/* Main Content Grid */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
 
                     {/* Brand Info */}
-                    <div className="space-y-3">
+                    <div className="flex flex-col gap-2">
                         <Link
                             href="/"
-                            className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 hover:opacity-90 transition-opacity"
+                            className="text-2xl font-black tracking-tight text-blue-600 transition-opacity hover:opacity-90"
                         >
                             Nexis
                         </Link>
-                        <p className="text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
+                        <p className="text-sm leading-relaxed text-slate-500">
                             Professional AC sales, installation, repairs, and routine maintenance services for home and office.
                         </p>
                     </div>
 
                     {/* Quick Links */}
                     <div className="space-y-3">
-                        <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-100">Quick Links</h3>
+                        <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-900">
+                            Quick Links
+                        </h3>
                         <ul className="space-y-2 text-sm">
                             <li>
-                                <Link href="/#services" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Services</Link>
+                                <Link
+                                    href="/#services"
+                                    className="rounded-md transition-colors hover:bg-blue-100 hover:text-slate-950 px-2 py-1 -ml-2 inline-block font-medium"
+                                >
+                                    Services
+                                </Link>
                             </li>
                             <li>
-                                <Link href="/#contact" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Contact Us</Link>
+                                <Link
+                                    href="/#contact"
+                                    className="rounded-md transition-colors hover:bg-blue-100 hover:text-slate-950 px-2 py-1 -ml-2 inline-block font-medium"
+                                >
+                                    Contact Us
+                                </Link>
                             </li>
                         </ul>
                     </div>
 
                     {/* Contact Details */}
                     <div className="space-y-3">
-                        <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-100">Contact Info</h3>
+                        <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-900">
+                            Contact Info
+                        </h3>
                         <ul className="space-y-2.5 text-sm">
                             <li className="flex items-start gap-2.5">
-                                <MapPin className="h-4 w-4 text-zinc-500 shrink-0 mt-0.5" />
-                                <span>124 Company St, Suite 100</span>
+                                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-blue-600" />
+                                <span className="text-slate-600">124 Company St, Suite 100</span>
                             </li>
                             <li className="flex items-center gap-2.5">
-                                <Phone className="h-4 w-4 text-zinc-500 shrink-0" />
-                                <a href="tel:14346" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+                                <Phone className="h-4 w-4 shrink-0 text-blue-600" />
+                                <a
+                                    href="tel:+14346000000"
+                                    className="text-slate-600 transition-colors hover:text-blue-600"
+                                >
                                     +1 (434) 600-0000
                                 </a>
                             </li>
                             <li className="flex items-center gap-2.5">
-                                <Mail className="h-4 w-4 text-zinc-500 shrink-0" />
-                                <a href="mailto:info@nexis.com" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+                                <Mail className="h-4 w-4 shrink-0 text-blue-600" />
+                                <a
+                                    href="mailto:info@nexis.com"
+                                    className="text-slate-600 transition-colors hover:text-blue-600"
+                                >
                                     info@nexis.com
                                 </a>
                             </li>
@@ -60,12 +80,14 @@ const Footer = () => {
 
                     {/* Business Hours */}
                     <div className="space-y-3">
-                        <h3 className="text-base font-semibold text-zinc-900 dark:text-zinc-100">Working Hours</h3>
+                        <h3 className="text-sm font-semibold uppercase tracking-wider text-slate-900">
+                            Working Hours
+                        </h3>
                         <div className="flex items-start gap-2.5 text-sm">
-                            <Clock className="h-4 w-4 text-zinc-500 shrink-0 mt-0.5" />
+                            <Clock className="mt-0.5 h-4 w-4 shrink-0 text-blue-600" />
                             <div>
-                                <p className="font-medium text-zinc-900 dark:text-zinc-200">Monday – Sunday</p>
-                                <p className="text-zinc-500 dark:text-zinc-400">9:00 AM – 9:00 PM</p>
+                                <p className="font-medium text-slate-900">Monday – Sunday</p>
+                                <p className="text-slate-500">9:00 AM – 9:00 PM</p>
                             </div>
                         </div>
                     </div>
@@ -73,11 +95,15 @@ const Footer = () => {
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="mt-12 pt-6 border-t border-zinc-200 dark:border-zinc-800 text-center text-xs text-zinc-500 dark:text-zinc-500 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-100 pt-6 text-xs text-slate-500 sm:flex-row">
                     <p>© {new Date().getFullYear()} Nexis. All rights reserved.</p>
-                    <div className="flex gap-4">
-                        <Link href="#" className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Privacy Policy</Link>
-                        <Link href="#" className="hover:text-zinc-900 dark:hover:text-zinc-300 transition-colors">Terms of Service</Link>
+                    <div className="flex gap-6">
+                        <Link href="#" className="transition-colors hover:text-slate-900">
+                            Privacy Policy
+                        </Link>
+                        <Link href="#" className="transition-colors hover:text-slate-900">
+                            Terms of Service
+                        </Link>
                     </div>
                 </div>
             </div>

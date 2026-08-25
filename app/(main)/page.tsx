@@ -1,5 +1,6 @@
 import CTA from "./components/cta"
 import Hero from "./components/hero"
+import Products from "./components/products"
 import Services from "./components/services"
 
 
@@ -8,6 +9,7 @@ const MainPage = () => {
     <div>
       <Hero/>
       <Services/>
+      <Products/>
       <CTA/>
     </div>
   )
